@@ -1,0 +1,18 @@
+{
+  "name": "season-studio",
+  "version": "0.2.0",
+  "description": "Season Studio: a pixel-art studio window that follows Korean time. Sunrise and sunset for Seoul pick day, dusk and night; the month picks what falls outside (spring petals, summer rain, autumn leaves, winter snow). Based on Rainy Studio remix, made with the BackdropKit editor (https://github.com/winchxyz/backdropkit). Not made by Anthropic.",
+  "author": { "name": "BackdropKit editor (remixed)", "url": "https://github.com/winchxyz/backdropkit" },
+  "homepage": "https://github.com/winchxyz/backdropkit",
+  "license": "MIT",
+  "userConfig": {
+    "sidebar": {
+      "type": "number",
+      "title": "사이드바 너비",
+      "description": "0(기본)이면 배경을 창 전체에 고정해서 그려요. 값을 주면 넓은 창에서 그림을 그만큼 오른쪽으로 비켜 그려요(포인트).",
+      "default": 0,
+      "min": 0,
+      "max": 600
+    }
+  }
+}

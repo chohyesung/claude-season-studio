@@ -1,0 +1,6 @@
+{
+  "name": "season-studio",
+  "owner": { "name": "BackdropKit editor (remixed)", "url": "https://github.com/winchxyz/backdropkit" },
+  "metadata": { "description": "Season Studio: a pixel-art studio window on Korean time, with petals, rain, leaves or snow by season. Not made by Anthropic." },
+  "plugins": [ { "name": "season-studio", "source": "./mod", "description": "A studio window that follows Seoul's sunrise and sunset and Korea's seasons.", "version": "0.2.0" } ]
+}
