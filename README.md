@@ -67,3 +67,7 @@ claude plugin uninstall season-studio
 ## 출처
 - 원본: [BackdropKit](https://github.com/winchxyz/backdropkit) (MIT 라이선스)의 Rainy Studio 테마를 고친 리믹스예요.
 - Anthropic이 만든 테마가 아니에요.
+
+## 내려받기 (터미널을 쓰지 않을 때)
+
+`downloads` 폴더에 `season-studio.plugin` 파일이 있어요. 눌러서 `Download raw file`(다운로드 아이콘)로 받은 뒤, 압축을 풀지 않고 플러그인 올리기 메뉴에 올려요.
